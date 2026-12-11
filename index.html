@@ -1,152 +1,323 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-  </head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de Felipe Rojas Valverde, desarrollador de software.">
+    <meta name="author" content="Felipe Rojas Valverde">
 
-  <body>
+    <title>Felipe Rojas | Portafolio</title>
 
-    <header class="header">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
 
-      <nav class="navbar">
-        <div class="logo">PORTAFOLIO RIWI .</div>
+<body>
 
-        <div class="nav-right">
-          <div class="links">
-            <a href="#">Proyectos del trayecto # 1</a>
-            <a href="#">Sobre mi</a>
-          </div>
-          <button class="btn-nav">
-            <a href="https://xanaxkid2.github.io/Rueda-libre-con-frameworks/index.html"  target="_blank">Rueda Libre</a></button>
-        </div>
-      </nav>
+    <header class="header" id="inicio">
+        <nav class="navbar" aria-label="Navegación principal">
 
+            <a href="#inicio" class="logo">
+                PORTAFOLIO RIWI<span>.</span>
+            </a>
+
+            <div class="nav-right">
+                <div class="links">
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#sobre-mi">Sobre mí</a>
+                </div>
+
+                <a
+                    class="btn-nav"
+                    href="https://xanaxkid2.github.io/Rueda-libre-con-frameworks/index.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Rueda Libre
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+        </nav>
     </header>
 
-    <section class="promo-carousel">
-      
+    <section class="promo-carousel" aria-label="Mensaje de bienvenida">
+        <div class="promo-content">
+            <div class="promo-slide active">
+                <span class="promo-tag">
+                    <i class="fa-solid fa-globe"></i>
+                </span>
 
-      <div class="promo-content">
-        <div class="promo-slide active">
-          <span class="promo-tag">
-            <i class="fa-solid fa-globe"></i>
-          </span>
-          <p>Bienvenido a mi portafolio personal</p>
-          <span class="promo-detail">- ruta 1</span>
+                <span>Bienvenido a mi portafolio personal</span>
+                <span class="promo-detail">- RUTA 1</span>
+            </div>
         </div>
-
-    
     </section>
 
     <main>
-      <section class="hero">
-        <div class="hero-text">
-          <h1>
-            FELIPE<br />
-            ROJAS VALVERDE
-          </h1>
 
-          <p>DESARROLLADOR DE SOFTWARE</p>
-          <p class="clan">clan ubuntu</p>
-        </div>
+        <section class="hero">
 
-        <div class="hero-image-wrapper">
-          <div class="hero-image">
-            <img src="assets/pfp-hero.png" alt="foto de perfil" />
-          </div>
+            <div class="hero-text">
 
-          <img src="assets/deco-hero.png" alt="" class="hero-decoration" />
-        </div>
-      </section>
+                <span class="hero-label">
+                    <span class="status-dot"></span>
+                    DISPONIBLE PARA APRENDER Y CREAR
+                </span>
 
-     
-      <section class="content">
-          <h3 class="subtle">PROYECTOS</h3>
+                <h1>
+                    FELIPE<br>
+                    ROJAS <span>VALVERDE.</span>
+                </h1>
 
-          <div class="card">
-            <img
-              src="assets/proyectos.png"
-              alt=""
-              class="projects-decoration"
-            />
-
-            <div class="card-container">
-              <div class="project-card">
-                <h3>RUEDA LIBRE</h3>
-                <p>Desarrollo de ui web con HTML, CSS , bootstrap y tailwind</p>
-                <a href="https://xanaxkid2.github.io/Rueda-libre-con-frameworks/index.html" target="_blank">VER PROYECTO ↗</a>
-              </div>
-
-              <div class="project-card">
-                <h3>ALGORITMIA TR 1</h3>
-                <p>Algoritmos y lógica de programación en javascript y ps-int</p>
-                <a href="https://github.com/xanaxkid2/Algoritmia-Ruta-1"  target="_blank" >VER PROYECTO ↗</a>
-              </div>
-
-              <div class="project-card">
-                <h3>INTELIGENCIA ARTIFICIAL</h3>
-                <p>proyecto pagina con lovable - stich y otros retos del curso.</p>
-                <a href="https://github.com/xanaxkid2/IA-trayecto-1.git" target="_blank">VER PROYECTO ↗</a>
-              </div>
-
-              <div class="project-card">
-                <h3>ZEN MOBILE</h3>
-                <p>Proyecto academico , app android desarrollada en kotlin.</p>
-                <a href="">VER PROYECTO ↗</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="about-section">
-
-          
-          <div class="about-image">
-            <img src="assets/about.png" alt="Mascota decorativa" />
-          </div>
-
-          <div class="about-wrapper">
-            <div class="about-card">
-              <div class="about-info">
-                <h3>SOBRE MÍ</h3>
-                <p>
-                  Técnico auxiliar en desarrollo de software, apasionado por el
-                  graffiti y el arte. Me gusta crear experiencias únicas, código
-                  limpio y verdaderamente útil.
+                <p class="hero-description">
+                    DESARROLLADOR DE SOFTWARE
                 </p>
-              </div>
 
-              <div class="about-skills">
-                <h3>SKILLSET</h3>
-                <ul>
-                  <li>Trabajo en equipo</li>
-                  <li>Constancia</li>
-                  <li>Búsqueda continua de conocimiento</li>
-                  <li>Enfoque creativo</li>
-                </ul>
-              </div>
+                <span class="clan">CLAN UBUNTU · RIWI</span>
+
+                <a href="#proyectos" class="hero-button">
+                    EXPLORAR PROYECTOS
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
             </div>
-          </div>
+
+            <div class="hero-image-wrapper">
+
+                <div class="hero-image">
+                    <img
+                        src="assets/pfp-hero.png"
+                        alt="Fotografía de Felipe Rojas Valverde"
+                    >
+                </div>
+
+                <img
+                    src="assets/deco-hero.png"
+                    alt=""
+                    class="hero-decoration"
+                    aria-hidden="true"
+                >
+
+                <span class="image-caption">CREATIVIDAD + CÓDIGO</span>
+
+            </div>
+
         </section>
 
-        <footer>
-          <section class="footer-content">
-            <p> FELIPE ROJAS </p>
-            <P> RIWI </P>
-            <P> 2026@ </P>
-          </section>
-        </footer>
+        <section class="content" id="proyectos">
 
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">MI TRABAJO</span>
+                    <h2>PROYECTOS<span>.</span></h2>
+                </div>
 
+                <span class="section-number">01 / 02</span>
+            </div>
 
-      </section>
+            <div class="card">
+
+                <img
+                    src="assets/proyectos.png"
+                    alt=""
+                    class="projects-decoration"
+                    aria-hidden="true"
+                >
+
+                <div class="card-container">
+
+                    <article class="project-card">
+                        <span class="project-number">01</span>
+
+                        <div>
+                            <h3>RUEDA LIBRE</h3>
+                            <p>
+                                Desarrollo de interfaz web utilizando HTML,
+                                CSS, Bootstrap y Tailwind.
+                            </p>
+                        </div>
+
+                        <a
+                            href="https://xanaxkid2.github.io/Rueda-libre-con-frameworks/index.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            VER PROYECTO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-number">02</span>
+
+                        <div>
+                            <h3>ALGORITMIA TR 1</h3>
+                            <p>
+                                Desarrollo de algoritmos y lógica de
+                                programación con JavaScript y PSeInt.
+                            </p>
+                        </div>
+
+                        <a
+                            href="https://github.com/xanaxkid2/Algoritmia-Ruta-1"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            VER PROYECTO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-number">03</span>
+
+                        <div>
+                            <h3>INTELIGENCIA ARTIFICIAL</h3>
+                            <p>
+                                Proyecto web desarrollado con Lovable,
+                                Stitch y otros retos de inteligencia artificial.
+                            </p>
+                        </div>
+
+                        <a
+                            href="https://github.com/xanaxkid2/IA-trayecto-1.git"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            VER PROYECTO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-number">04</span>
+
+                        <div>
+                            <h3>VALHALLA LANDING PAGE</h3>
+                            <p>
+                                Proyecto académico: landing page responsive
+                                desarrollada con HTML y CSS.
+                            </p>
+                        </div>
+
+                        <a
+                            href="https://xanaxkid2.github.io/valhalla-landing-Felipe-Rojas/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            VER PROYECTO
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="sobre-mi">
+
+            <div class="about-image">
+                <img
+                    src="assets/about.png"
+                    alt="Ilustración decorativa del portafolio"
+                    loading="lazy"
+                >
+
+                <span class="about-image-caption">
+                    UN POCO SOBRE MÍ
+                </span>
+            </div>
+
+            <div class="about-wrapper">
+
+                <div class="about-card">
+
+                    <div class="about-info">
+                        <span class="section-label">¿QUIÉN SOY?</span>
+
+                        <h2>SOBRE MÍ<span>.</span></h2>
+
+                        <p>
+                            Soy técnico auxiliar en desarrollo de software,
+                            apasionado por la tecnología y las
+                            expresiones artísticas. Me caracterizo por mi
+                            constancia, curiosidad y disposición para aprender,
+                            siempre buscando nuevos conocimientos y formas de
+                            transformar ideas en soluciones.
+                        </p>
+                    </div>
+
+                    <div class="about-skills">
+                        <span class="section-label">LO QUE ME DEFINE</span>
+
+                        <h3>SKILLSET<span>.</span></h3>
+
+                        <ul>
+                            <li>
+                                <i class="fa-solid fa-star"></i>
+                                Trabajo en equipo
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-star"></i>
+                                Constancia
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-star"></i>
+                                Aprendizaje continuo
+                            </li>
+
+                            <li>
+                                <i class="fa-solid fa-star"></i>
+                                Enfoque creativo
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
     </main>
-  </body>
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#inicio" class="footer-logo">
+                FELIPE ROJAS<span>.</span>
+            </a>
+
+            <p>DESARROLLADOR DE SOFTWARE · RIWI</p>
+
+            <a href="#inicio" class="back-top">
+                VOLVER ARRIBA
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 FELIPE ROJAS VALVERDE</span>
+            <span>HECHO CON CREATIVIDAD Y CÓDIGO.</span>
+        </div>
+
+    </footer>
+
+    <a
+        href="https://github.com/xanaxkid2"
+        class="github-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visitar mi perfil de GitHub"
+        title="Visita mi GitHub"
+    >
+        <i class="fa-brands fa-github"></i>
+        <span>GITHUB</span>
+    </a>
+
+</body>
 </html>
